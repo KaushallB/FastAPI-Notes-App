@@ -1,19 +1,30 @@
 # FastAPI Notes App
 
-A simple Notes web app built with FastAPI, MongoDB (PyMongo), and Jinja2 templates. It lets you create notes with a title, description, and optional "important" flag, then lists them on the homepage.
+A simple Notes web app built with FastAPI, MongoDB, and Jinja2 templates. It lets you create, update, delete and view your notes.
 
 ## Features
 
-- Create notes via a web form
+- Create notes 
+- Read/view all notes 
+- Update notes 
+- Delete notes
 - Mark notes as important
-- View all notes on the homepage
 - Server-rendered UI with Jinja2
+
+## API Routes
+
+| Method | Route | Description |
+|--------|-------|-------------|
+| GET | `/` | View all notes |
+| POST | `/` | Create a new note |
+| POST | `/update/{note_id}` | Update a note |
+| POST | `/delete/{note_id}` | Delete a note |
 
 ## Tech Stack
 
 - FastAPI
 - Jinja2 templates
-- MongoDB (PyMongo)
+- MongoDB 
 - Bootstrap 5
 
 ## Project Structure
