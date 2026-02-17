@@ -5,3 +5,4 @@ venv/
 .idea/
 .vscode/
 
+users.db
