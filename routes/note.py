@@ -36,6 +36,7 @@ async def create_note(request: Request):
     note = con.notes.notes.insert_one(formDict)
 
     # Fetching notes again
+
     newDocs = get_notes()
     return templates.TemplateResponse("index.html",{"request": request,"newDocs": newDocs,"success": True})
 
